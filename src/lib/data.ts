@@ -17,8 +17,8 @@ export const site = {
 };
 
 export const about = [
-  "I'm a software engineer in Bengaluru, currently the founding engineer at Lenity Health, where I've built and architected a production AI voice-agent platform from scratch as the primary engineer on a two-person team — owning everything from system design and backend services to AI integrations and production infrastructure.",
-  "The platform turns unstructured phone conversations into structured intents, summaries, and automated clinical workflows for medical practices. In its first 30 days it processed over 2,500 production calls, and its event-driven pipeline has driven 100+ automated tele-encounters into eClinicalWorks since launch.",
+  "I'm a software engineer in Bengaluru and a founding engineer at Lenity Health. As the primary engineer on a two-person team, I architected and developed a production voice AI operations and clinical workflow automation platform from scratch — system design, a Java/Spring Boot backend, and a React/TypeScript frontend.",
+  "Voice agents for medical practices run on Retell AI, and an event-driven pipeline maps the resulting intents into clinical actions in eClinicalWorks. The platform handles 9,000+ production calls a month and has automated 100+ tele-encounters, reducing staff effort by an estimated 30%.",
   "Before Lenity, I shipped AI-powered reporting features at CAST Software and built inventory systems serving 500+ active users at Powerplay. I care about systems that hold up in production, interfaces that stay out of the way, and owning problems from architecture to deployment.",
 ];
 
@@ -37,18 +37,28 @@ export const experience: Experience[] = [
   {
     company: "Lenity Health",
     companyUrl: "https://www.linkedin.com/company/lenityhealth/",
-    role: "Software Engineer II",
+    role: "Software Engineer II (Founding Engineer)",
     period: "Jan 2026 — Present",
     location: "Bengaluru",
     summary:
-      "Built and architected a production AI voice-agent platform from scratch as the primary engineer on a 2-person team — owning system design, Java/Spring Boot services, React/TypeScript frontends, AI integrations, workflow automation, and production infrastructure.",
+      "Primary engineer on a 2-person team, building a production voice AI operations and clinical workflow automation platform from system design through deployment.",
     highlights: [
-      "Built the Retell AI voice-agent pipeline and real-time operations dashboard — 2,500+ production calls processed in 30 days, converting unstructured conversations into structured intents, summaries, and actionable workflows for medical practices.",
-      "Designed an event-driven workflow pipeline connecting AI-generated intent to downstream clinical automation, including structured payload generation and eClinicalWorks integration via Cyberdesk — 100+ automated tele-encounters since launch.",
-      "Designed for concurrent voice workloads — 20 simultaneous AI calls on the current Retell configuration — with a modular architecture for onboarding new practices, intents, and workflows.",
-      "Owned the complete engineering lifecycle: architecture, implementation, debugging, deployment, product decisions, and hiring in a high-autonomy 2-engineer org.",
+      "Architected and developed a production voice AI operations and clinical workflow automation platform from scratch as the primary engineer on a 2-person team, owning system design, the Java/Spring Boot backend, and the React/TypeScript frontend.",
+      "Designed and built voice agents using Retell AI, defining conversation pathways, conditional flows, agent instructions, and structured post-call analysis configurations for medical practice workflows.",
+      "Developed backend systems for call lifecycle management, database schema design and optimization, handling 9,000+ production calls per month; implemented idempotent event processing, locking mechanisms, and error handling for Retell events.",
+      "Implemented role-based access control (RBAC) across API endpoints and developed a real-time call tracking dashboard with staff effort analytics.",
+      "Designed an event-driven workflow pipeline mapping AI-generated intents to clinical actions through eClinicalWorks (eCW) integration via Cyberdesk, automating 100+ tele-encounters and reducing staff effort by an estimated 30%.",
+      "Owned production infrastructure and deployments on AWS Elastic Beanstalk and Amazon RDS, including IP-based access restrictions, SSL/TLS certificate management, and production debugging.",
     ],
-    tags: ["Java", "Spring Boot", "React", "TypeScript", "Retell AI", "Event-Driven Architecture"],
+    tags: [
+      "Java",
+      "Spring Boot",
+      "React",
+      "TypeScript",
+      "Retell AI",
+      "AWS",
+      "Event-Driven Architecture",
+    ],
   },
   {
     company: "CAST Software",
@@ -59,11 +69,11 @@ export const experience: Experience[] = [
     summary:
       "Worked across React and Go microservices on developer-facing product features and infrastructure.",
     highlights: [
-      "Developed an Application Report Generation feature using React and Go, with optional AI-generated summaries powered by LangChain and Claude endpoints.",
-      "Optimized production Dockerfiles, cutting container image sizes by 500MB+ and accelerating CI/CD pipeline execution.",
-      "Integrated OpenAPI/Swagger documentation across Go microservices and implemented deep linking for application flaw insights, improving API discoverability and cross-team debugging.",
+      "Developed an Application Report Generation feature using React and Go, with optional AI-generated summaries powered by LangChain and Claude API.",
+      "Optimized production Dockerfiles, reducing container image sizes by 500+ MB and accelerating CI/CD pipeline execution.",
+      "Integrated OpenAPI/Swagger documentation across Go microservices and implemented deep linking for application flaw insights, improving API discoverability and cross-team debugging workflows.",
     ],
-    tags: ["React", "Go", "LangChain", "Claude", "Docker", "OpenAPI"],
+    tags: ["React", "Go", "LangChain", "Claude API", "Docker", "OpenAPI"],
   },
   {
     company: "Powerplay",
@@ -75,7 +85,7 @@ export const experience: Experience[] = [
       "Built backend systems for construction-management workflows at scale.",
     highlights: [
       "Engineered a Subcontractor Inventory Management System with version history and analytics for 500+ active users.",
-      "Reduced API response times by 70% via optimized paginated endpoints; implemented Elasticsearch for rapid Material Return ID search.",
+      "Reduced API response times by 70% by designing optimized paginated endpoints, and implemented Elasticsearch for rapid Material Return ID search.",
       "Built asynchronous Excel report generation using Amazon SQS and executed database migrations for 2,000+ legacy records.",
     ],
     tags: ["REST APIs", "Elasticsearch", "Amazon SQS"],
@@ -85,23 +95,30 @@ export const experience: Experience[] = [
 export const skills: { label: string; items: string[] }[] = [
   {
     label: "Languages",
-    items: ["Java", "Python", "Go", "C++", "JavaScript", "TypeScript", "SQL"],
+    items: ["Java", "Go", "Python", "TypeScript", "JavaScript", "SQL", "C++"],
   },
   {
     label: "Frameworks",
-    items: ["Spring Boot", "React", "Next.js", "FastAPI", "Node.js", "Redux"],
+    items: ["Spring Boot", "FastAPI", "Node.js", "React", "Next.js", "Redux"],
   },
   {
     label: "Cloud & Infrastructure",
-    items: ["AWS", "Docker", "Kubernetes", "Jenkins", "ArgoCD", "Linux", "Shell Scripting"],
+    items: ["AWS", "Docker", "Kubernetes", "Jenkins", "Argo CD", "Linux", "Shell Scripting"],
   },
   {
     label: "Systems & Data",
-    items: ["REST APIs", "Microservices", "Event-Driven Architecture", "MongoDB", "Elasticsearch"],
+    items: [
+      "REST APIs",
+      "Microservices",
+      "Event-Driven Architecture",
+      "MongoDB",
+      "Elasticsearch",
+      "Amazon SQS",
+    ],
   },
   {
     label: "AI & Developer Tools",
-    items: ["Retell AI", "Claude", "LangChain", "OpenAPI/Swagger", "Git", "Prometheus", "Grafana"],
+    items: ["Retell AI", "LangChain", "Claude API", "Prometheus", "Grafana", "Git", "OpenAPI/Swagger"],
   },
 ];
 

@@ -14,7 +14,7 @@ const geistMono = Geist_Mono({
 });
 
 const description =
-  "Software Engineer II and founding engineer at Lenity Health, building production AI voice-agent platforms, event-driven backends, and real-time dashboards. Based in Bengaluru, India.";
+  "Software Engineer II (Founding Engineer) at Lenity Health, building production voice AI operations, clinical workflow automation, and event-driven backends. Based in Bengaluru, India.";
 
 export const metadata: Metadata = {
   // Update this to your custom domain after deploying.
